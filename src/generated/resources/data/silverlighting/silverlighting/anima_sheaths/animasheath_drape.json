@@ -1,0 +1,22 @@
+{
+  "animasheath_properties": {},
+  "enchantments": [
+    {
+      "id": "minecraft:feather_falling",
+      "lvl": 2
+    }
+  ],
+  "name": "silverlighting:animasheath_drape",
+  "properties": {
+    "attack_base": 1.0,
+    "max_damage": 60,
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "carry_type": "default",
+    "model": "silverlighting:model/animasheath_drape.obj",
+    "texture": "silverlighting:model/animasheath_drape.png"
+  }
+}

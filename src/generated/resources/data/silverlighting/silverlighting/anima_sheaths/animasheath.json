@@ -1,0 +1,17 @@
+{
+  "animasheath_properties": {},
+  "name": "silverlighting:animasheath",
+  "properties": {
+    "attack_base": 1.0,
+    "max_damage": 60,
+    "sword_type": [
+      "sealed"
+    ],
+    "unbreakable": true
+  },
+  "render": {
+    "carry_type": "default",
+    "model": "silverlighting:model/animasheath.obj",
+    "texture": "silverlighting:model/animasheath.png"
+  }
+}

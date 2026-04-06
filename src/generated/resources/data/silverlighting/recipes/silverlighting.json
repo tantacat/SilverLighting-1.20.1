@@ -1,0 +1,44 @@
+{
+  "type": "silverlighting:shaped_recipe",
+  "blade": "silverlighting:silverlighting",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "silverlighting:broken_bamboo"
+    },
+    "I": {
+      "item": "slashblade:proudsoul_ingot"
+    },
+    "L": {
+      "item": "minecraft:lapis_block"
+    },
+    "M": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade_silverbamboo",
+      "request": {
+        "kill": 0,
+        "sword_type": [
+          "broken"
+        ]
+      }
+    },
+    "R": {
+      "tag": "forge:dyes/red"
+    },
+    "S": {
+      "tag": "forge:string"
+    },
+    "T": {
+      "item": "slashblade:proudsoul_trapezohedron"
+    }
+  },
+  "pattern": [
+    "LSB",
+    "IBR",
+    "MIT"
+  ],
+  "result": {
+    "item": "silverlighting:animasheath"
+  },
+  "show_notification": true
+}

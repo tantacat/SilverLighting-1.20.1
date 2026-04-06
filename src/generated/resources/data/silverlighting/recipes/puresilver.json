@@ -1,0 +1,54 @@
+{
+  "type": "silverlighting:shaped_recipe",
+  "blade": "silverlighting:puresilver",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "silverlighting:broken_bamboo"
+    },
+    "D": {
+      "tag": "forge:gems/diamond"
+    },
+    "G": {
+      "item": "minecraft:gold_block"
+    },
+    "L": {
+      "tag": "forge:glass"
+    },
+    "M": {
+      "type": "silverlighting:blade",
+      "item": "silverlighting:animasheath",
+      "request": {
+        "enchantments": [
+          {
+            "id": "minecraft:sharpness",
+            "lvl": 3
+          }
+        ],
+        "name": "silverlighting:silverlighting",
+        "proudsoul": 3000,
+        "refine": 20
+      }
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "S": {
+      "type": "silverlighting:blade",
+      "item": "slashblade:proudsoul_sphere",
+      "request": {}
+    },
+    "T": {
+      "item": "slashblade:proudsoul_trapezohedron"
+    }
+  },
+  "pattern": [
+    "GBB",
+    "NSD",
+    "MTL"
+  ],
+  "result": {
+    "item": "silverlighting:animasheath"
+  },
+  "show_notification": true
+}

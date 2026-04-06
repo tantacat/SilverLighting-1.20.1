@@ -1,0 +1,50 @@
+{
+  "type": "silverlighting:shaped_recipe",
+  "blade": "silverlighting:animasheath_gold",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "silverlighting:broken_bamboo"
+    },
+    "I": {
+      "type": "silverlighting:blade",
+      "item": "slashblade:proudsoul_ingot",
+      "request": {
+        "enchantments": [
+          {
+            "id": "minecraft:thorns"
+          }
+        ]
+      }
+    },
+    "M": {
+      "type": "silverlighting:blade",
+      "item": "silverlighting:animasheath",
+      "request": {
+        "kill": 200,
+        "proudsoul": 2000
+      }
+    },
+    "P": {
+      "item": "slashblade:proudsoul"
+    },
+    "R": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "slashblade:rodai_golden",
+        "proud_soul": 1000,
+        "refine": 10
+      }
+    }
+  },
+  "pattern": [
+    " BI",
+    "PRB",
+    "MP "
+  ],
+  "result": {
+    "item": "silverlighting:animasheath"
+  },
+  "show_notification": true
+}

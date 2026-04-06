@@ -1,0 +1,24 @@
+{
+  "animasheath_properties": {
+    "destructable": true
+  },
+  "enchantments": [
+    {
+      "id": "minecraft:power",
+      "lvl": 5
+    }
+  ],
+  "name": "silverlighting:animasheath_stone",
+  "properties": {
+    "attack_base": 1.5,
+    "max_damage": 70,
+    "sword_type": [
+      "enchanted"
+    ]
+  },
+  "render": {
+    "carry_type": "default",
+    "model": "silverlighting:model/animasheath_spite.obj",
+    "texture": "silverlighting:model/animasheath_stone.png"
+  }
+}

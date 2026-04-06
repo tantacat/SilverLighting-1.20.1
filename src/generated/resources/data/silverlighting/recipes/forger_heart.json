@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "1": {
+      "type": "silverlighting:random_proudsoul_sphere",
+      "item": "slashblade:proudsoul_sphere"
+    },
+    "2": {
+      "type": "silverlighting:random_proudsoul_sphere",
+      "item": "slashblade:proudsoul_sphere"
+    },
+    "3": {
+      "type": "silverlighting:random_proudsoul_sphere",
+      "item": "slashblade:proudsoul_sphere"
+    },
+    "4": {
+      "type": "silverlighting:random_proudsoul_sphere",
+      "item": "slashblade:proudsoul_sphere"
+    },
+    "6": {
+      "type": "silverlighting:random_proudsoul_sphere",
+      "item": "slashblade:proudsoul_sphere"
+    },
+    "7": {
+      "type": "silverlighting:random_proudsoul_sphere",
+      "item": "slashblade:proudsoul_sphere"
+    },
+    "8": {
+      "type": "silverlighting:random_proudsoul_sphere",
+      "item": "slashblade:proudsoul_sphere"
+    },
+    "9": {
+      "type": "silverlighting:random_proudsoul_sphere",
+      "item": "slashblade:proudsoul_sphere"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "789",
+    "4N6",
+    "123"
+  ],
+  "result": {
+    "item": "silverlighting:forger_heart"
+  },
+  "show_notification": true
+}

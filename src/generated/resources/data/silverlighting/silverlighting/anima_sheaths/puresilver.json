@@ -1,0 +1,26 @@
+{
+  "animasheath_properties": {},
+  "enchantments": [
+    {
+      "id": "minecraft:sharpness",
+      "lvl": 3
+    },
+    {
+      "id": "minecraft:unbreaking",
+      "lvl": 3
+    }
+  ],
+  "name": "silverlighting:puresilver",
+  "properties": {
+    "attack_base": 1.0,
+    "max_damage": 121,
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "carry_type": "default",
+    "model": "silverlighting:model/puresilver.obj",
+    "texture": "silverlighting:model/puresilver.png"
+  }
+}

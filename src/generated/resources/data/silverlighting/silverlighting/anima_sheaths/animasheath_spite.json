@@ -1,0 +1,22 @@
+{
+  "animasheath_properties": {},
+  "enchantments": [
+    {
+      "id": "minecraft:power",
+      "lvl": 5
+    }
+  ],
+  "name": "silverlighting:animasheath_spite",
+  "properties": {
+    "attack_base": 1.5,
+    "max_damage": 70,
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "carry_type": "default",
+    "model": "silverlighting:model/animasheath_spite.obj",
+    "texture": "silverlighting:model/animasheath_spite.png"
+  }
+}

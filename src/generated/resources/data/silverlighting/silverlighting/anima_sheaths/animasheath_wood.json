@@ -1,0 +1,24 @@
+{
+  "animasheath_properties": {
+    "destructable": true
+  },
+  "enchantments": [
+    {
+      "id": "minecraft:feather_falling",
+      "lvl": 2
+    }
+  ],
+  "name": "silverlighting:animasheath_wood",
+  "properties": {
+    "attack_base": 1.0,
+    "max_damage": 60,
+    "sword_type": [
+      "enchanted"
+    ]
+  },
+  "render": {
+    "carry_type": "default",
+    "model": "silverlighting:model/animasheath_drape.obj",
+    "texture": "silverlighting:model/animasheath_wood.png"
+  }
+}

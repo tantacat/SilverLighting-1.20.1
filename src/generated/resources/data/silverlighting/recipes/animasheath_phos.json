@@ -1,0 +1,62 @@
+{
+  "type": "silverlighting:shaped_recipe",
+  "blade": "silverlighting:animasheath_phos",
+  "category": "equipment",
+  "key": {
+    "1": {
+      "item": "minecraft:end_crystal"
+    },
+    "2": {
+      "tag": "forge:ores/diamond"
+    },
+    "B": {
+      "tag": "forge:storage_blocks/diamond"
+    },
+    "H": {
+      "item": "silverlighting:forger_heart"
+    },
+    "I": {
+      "type": "silverlighting:damaged_item",
+      "damage": 1561,
+      "item": "minecraft:diamond_sword",
+      "meta": true
+    },
+    "M": {
+      "type": "silverlighting:blade",
+      "item": "silverlighting:animasheath",
+      "request": {
+        "enchantments": [
+          {
+            "id": "minecraft:unbreaking",
+            "lvl": 5
+          }
+        ],
+        "kill": 500,
+        "model": "silverlighting:model/animasheath_phos.obj",
+        "name": "silverlighting:animasheath_diamond",
+        "proudsoul": 3500,
+        "refine": 10
+      }
+    },
+    "P": {
+      "item": "silverlighting:broken_bamboo"
+    },
+    "S": {
+      "type": "silverlighting:blade",
+      "item": "slashblade:proudsoul_sphere",
+      "request": {}
+    },
+    "T": {
+      "item": "slashblade:proudsoul_trapezohedron"
+    }
+  },
+  "pattern": [
+    "S1B",
+    "TP2",
+    "MHI"
+  ],
+  "result": {
+    "item": "silverlighting:animasheath"
+  },
+  "show_notification": true
+}

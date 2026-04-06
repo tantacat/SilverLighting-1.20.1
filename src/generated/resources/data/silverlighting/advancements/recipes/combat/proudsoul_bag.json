@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_proudsoul": {
+      "conditions": {
+        "items": [
+          {
+            "tag": "slashblade:proudsouls"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "silverlighting:proudsoul_bag"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_proudsoul",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "silverlighting:proudsoul_bag"
+    ]
+  },
+  "sends_telemetry_event": false
+}

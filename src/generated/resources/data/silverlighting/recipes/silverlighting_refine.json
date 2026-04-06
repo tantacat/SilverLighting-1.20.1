@@ -1,0 +1,27 @@
+{
+  "type": "silverlighting:shaped_recipe",
+  "blade": "silverlighting:silverlighting",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "tag": "forge:bamboo"
+    },
+    "P": {
+      "item": "slashblade:proudsoul"
+    },
+    "S": {
+      "type": "silverlighting:blade",
+      "item": "silverlighting:animasheath",
+      "request": {}
+    }
+  },
+  "pattern": [
+    " PB",
+    "PBP",
+    "SP "
+  ],
+  "result": {
+    "item": "silverlighting:animasheath"
+  },
+  "show_notification": true
+}

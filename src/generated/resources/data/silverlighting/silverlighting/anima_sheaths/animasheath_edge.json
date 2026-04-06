@@ -1,0 +1,22 @@
+{
+  "animasheath_properties": {},
+  "enchantments": [
+    {
+      "id": "minecraft:sharpness",
+      "lvl": 5
+    }
+  ],
+  "name": "silverlighting:animasheath_edge",
+  "properties": {
+    "attack_base": 2.3,
+    "max_damage": 80,
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "carry_type": "default",
+    "model": "silverlighting:model/animasheath_edge.obj",
+    "texture": "silverlighting:model/animasheath_edge.png"
+  }
+}

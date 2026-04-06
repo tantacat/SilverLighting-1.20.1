@@ -1,0 +1,24 @@
+{
+  "animasheath_properties": {
+    "destructable": true
+  },
+  "enchantments": [
+    {
+      "id": "minecraft:unbreaking",
+      "lvl": 5
+    }
+  ],
+  "name": "silverlighting:animasheath_diamond",
+  "properties": {
+    "attack_base": 2.1,
+    "max_damage": 90,
+    "sword_type": [
+      "enchanted"
+    ]
+  },
+  "render": {
+    "carry_type": "default",
+    "model": "silverlighting:model/animasheath_phos.obj",
+    "texture": "silverlighting:model/animasheath_diamond.png"
+  }
+}

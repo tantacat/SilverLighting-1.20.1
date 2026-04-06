@@ -1,0 +1,59 @@
+{
+  "type": "silverlighting:shaped_recipe",
+  "blade": "silverlighting:animasheath_drape",
+  "category": "equipment",
+  "key": {
+    "1": {
+      "tag": "forge:nuggets/gold"
+    },
+    "2": {
+      "tag": "forge:nuggets/gold"
+    },
+    "B": {
+      "tag": "minecraft:leaves"
+    },
+    "H": {
+      "item": "silverlighting:forger_heart"
+    },
+    "I": {
+      "tag": "forge:feathers"
+    },
+    "M": {
+      "type": "silverlighting:blade",
+      "item": "silverlighting:animasheath",
+      "request": {
+        "enchantments": [
+          {
+            "id": "minecraft:feather_falling",
+            "lvl": 2
+          }
+        ],
+        "kill": 500,
+        "model": "silverlighting:model/animasheath_drape.obj",
+        "name": "silverlighting:animasheath_wood",
+        "proudsoul": 2000,
+        "refine": 10
+      }
+    },
+    "P": {
+      "item": "silverlighting:broken_bamboo"
+    },
+    "S": {
+      "type": "silverlighting:blade",
+      "item": "slashblade:proudsoul_sphere",
+      "request": {}
+    },
+    "T": {
+      "item": "slashblade:proudsoul_trapezohedron"
+    }
+  },
+  "pattern": [
+    "S1B",
+    "TP2",
+    "MHI"
+  ],
+  "result": {
+    "item": "silverlighting:animasheath"
+  },
+  "show_notification": true
+}

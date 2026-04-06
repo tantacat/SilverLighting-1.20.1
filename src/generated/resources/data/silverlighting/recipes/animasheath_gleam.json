@@ -1,0 +1,58 @@
+{
+  "type": "silverlighting:shaped_recipe",
+  "blade": "silverlighting:animasheath_gleam",
+  "category": "equipment",
+  "key": {
+    "1": {
+      "tag": "forge:gems/emerald"
+    },
+    "2": {
+      "item": "minecraft:flint"
+    },
+    "B": {
+      "tag": "forge:storage_blocks/gold"
+    },
+    "H": {
+      "item": "silverlighting:forger_heart"
+    },
+    "I": {
+      "item": "minecraft:enchanting_table"
+    },
+    "M": {
+      "type": "silverlighting:blade",
+      "item": "silverlighting:animasheath",
+      "request": {
+        "enchantments": [
+          {
+            "id": "minecraft:thorns",
+            "lvl": 2
+          }
+        ],
+        "model": "silverlighting:model/animasheath_gleam.obj",
+        "name": "silverlighting:animasheath_gold",
+        "proudsoul": 4000,
+        "refine": 10
+      }
+    },
+    "P": {
+      "item": "silverlighting:broken_bamboo"
+    },
+    "S": {
+      "type": "silverlighting:blade",
+      "item": "slashblade:proudsoul_sphere",
+      "request": {}
+    },
+    "T": {
+      "item": "slashblade:proudsoul_trapezohedron"
+    }
+  },
+  "pattern": [
+    "S1B",
+    "TP2",
+    "MHI"
+  ],
+  "result": {
+    "item": "silverlighting:animasheath"
+  },
+  "show_notification": true
+}

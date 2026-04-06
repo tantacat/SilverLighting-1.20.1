@@ -1,0 +1,24 @@
+{
+  "animasheath_properties": {
+    "destructable": true
+  },
+  "enchantments": [
+    {
+      "id": "minecraft:thorns",
+      "lvl": 2
+    }
+  ],
+  "name": "silverlighting:animasheath_gold",
+  "properties": {
+    "attack_base": 0.8,
+    "max_damage": 30,
+    "sword_type": [
+      "enchanted"
+    ]
+  },
+  "render": {
+    "carry_type": "default",
+    "model": "silverlighting:model/animasheath_gleam.obj",
+    "texture": "silverlighting:model/animasheath_gold.png"
+  }
+}

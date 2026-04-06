@@ -1,0 +1,22 @@
+{
+  "animasheath_properties": {},
+  "enchantments": [
+    {
+      "id": "minecraft:unbreaking",
+      "lvl": 5
+    }
+  ],
+  "name": "silverlighting:animasheath_phos",
+  "properties": {
+    "attack_base": 2.1,
+    "max_damage": 90,
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "carry_type": "default",
+    "model": "silverlighting:model/animasheath_phos.obj",
+    "texture": "silverlighting:model/animasheath_phos.png"
+  }
+}

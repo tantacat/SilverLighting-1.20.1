@@ -1,0 +1,10 @@
+{
+	"loader": "forge:obj",
+	"__comment": "Add the following line on the same level as a 'model' declaration.",
+	"custom": { "flip-v": true },
+	"model": "silverlighting:models/obj/forger_heart.obj",
+	"textures": {
+    	"particle": "silverlighting:item/forger_heart",
+		"texture": "silverlighting:item/forger_heart"
+  	}
+}

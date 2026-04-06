@@ -1,0 +1,57 @@
+{
+  "type": "silverlighting:shaped_recipe",
+  "blade": "silverlighting:animasheath_spite",
+  "category": "equipment",
+  "key": {
+    "1": {
+      "tag": "forge:gravel"
+    },
+    "2": {
+      "tag": "forge:leather"
+    },
+    "B": {
+      "item": "minecraft:stone_bricks"
+    },
+    "H": {
+      "item": "silverlighting:forger_heart"
+    },
+    "I": {
+      "tag": "forge:obsidian"
+    },
+    "M": {
+      "type": "silverlighting:blade",
+      "item": "silverlighting:animasheath",
+      "request": {
+        "enchantments": [
+          {
+            "id": "minecraft:power",
+            "lvl": 5
+          }
+        ],
+        "model": "silverlighting:model/animasheath_spite.obj",
+        "name": "silverlighting:animasheath_stone",
+        "proudsoul": 10000
+      }
+    },
+    "P": {
+      "item": "silverlighting:broken_bamboo"
+    },
+    "S": {
+      "type": "silverlighting:blade",
+      "item": "slashblade:proudsoul_sphere",
+      "request": {}
+    },
+    "T": {
+      "item": "slashblade:proudsoul_trapezohedron"
+    }
+  },
+  "pattern": [
+    "S1B",
+    "TP2",
+    "MHI"
+  ],
+  "result": {
+    "item": "silverlighting:animasheath"
+  },
+  "show_notification": true
+}

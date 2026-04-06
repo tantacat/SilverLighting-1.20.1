@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "tag": "forge:chests"
+    },
+    "I": {
+      "tag": "forge:ingots/iron"
+    },
+    "P": {
+      "item": "slashblade:proudsoul_tiny"
+    },
+    "T": {
+      "item": "slashblade:proudsoul_trapezohedron"
+    }
+  },
+  "pattern": [
+    "PTP",
+    "PCP",
+    "PIP"
+  ],
+  "result": {
+    "item": "silverlighting:proudsoul_bag"
+  },
+  "show_notification": true
+}
